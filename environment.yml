@@ -1,0 +1,14 @@
+name: fmd-liquidity-buffering-repro
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.12
+  - pandas>=3.0
+  - numpy>=2.4
+  - scipy>=1.17
+  - matplotlib>=3.10
+  - openpyxl>=3.1
+  - pip

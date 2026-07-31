@@ -1,0 +1,9 @@
+quantity,value
+Uncontrolled beta_tilde (bivariate),-0.001797961010836961
+Uncontrolled R_tilde,0.007490974517148308
+Controlled beta_ddot (Table 4a),-0.0015336815427096433
+Controlled R_ddot,0.4892742933048233
+delta (R_max=1.3xR_ddot=0.636),19.048021510695012
+delta (R_max=1.0),5.47439093509118
+"Bias-adjusted beta* (delta=1, R_max=1.3xR_ddot)",-0.0014531649629772802
+"Bias-adjusted beta* (delta=1, R_max=1.0)",-0.0012535258941828546
