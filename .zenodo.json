@@ -5,12 +5,12 @@
     {
       "name": "Tosun, Halil",
       "affiliation": "ADA University, School of Agricultural and Food Sciences, Department of Animal Science, Baku, Azerbaijan",
-      "orcid": "https://orcid.org/0000-0001-5117-0390"
+      "orcid": "0000-0001-5117-0390"
     },
     {
       "name": "Turkten, Hatice",
       "affiliation": "Ondokuz Mayis University, Faculty of Agriculture, Department of Agricultural Economics, Samsun, Turkiye",
-      "orcid": "https://orcid.org/0000-0003-2037-7756"
+      "orcid": "0000-0003-2037-7756"
     }
   ],
   "keywords": [
@@ -24,10 +24,9 @@
     "reproducibility",
     "open science"
   ],
-  "license": "MIT",
-  "upload_type": "Publication / Working paper",
+  "license": "mit",
+  "upload_type": "software",
   "access_right": "open",
   "language": "eng",
-  "notes": "The MIT License applies to the code in this repository. The farm-level survey dataset is original human-subjects research data and is governed separately; see docs/DATA_DESCRIPTION.md for provenance, anonymization, and reuse terms. Confirm ethics approval covers public deposition before publishing this record (see docs/REPRODUCIBILITY_CHECKLIST.md).",
-  "version": "1.0.0"
+  "notes": "The MIT License applies to the code in this repository. The farm-level survey dataset is original human-subjects research data and is governed separately; see docs/DATA_DESCRIPTION.md for provenance, anonymization, and reuse terms. Confirm ethics approval covers public deposition before publishing this record (see docs/REPRODUCIBILITY_CHECKLIST.md)."
 }
