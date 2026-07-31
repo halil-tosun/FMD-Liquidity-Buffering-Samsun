@@ -34,6 +34,7 @@ STEPS = [
     "06_sensitivity_confounding",
     "07_precision_and_heterogeneity",
     "09_buffalo_subsample",
+    "10_village_clustered_robustness",
     "08_figures",
 ]
 

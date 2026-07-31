@@ -53,6 +53,7 @@ output/Table10_MDE_precision.csv
 output/Table11_heterogeneity_by_stratum.csv
 output/Table11b_stratum_total_effects_exact_SE.csv
 output/TableA1_buffalo_subsample.csv
+output/TableA2_village_clustered_se.csv
 
 figures/Figure1_vulnerability_distribution.png
 figures/Figure2_conceptual_model.png

@@ -48,6 +48,8 @@ FMD-Liquidity-Buffering-Samsun/
 │   ├── 05_vif_diagnostics.py                # Table 8
 │   ├── 06_sensitivity_confounding.py        # Table 9 (Oster 2019 bounding)
 │   ├── 07_precision_and_heterogeneity.py    # Tables 10, 11, 11b
+│   ├── 09_buffalo_subsample.py              # Table A1
+│   ├── 10_village_clustered_robustness.py   # Table A2
 │   ├── 08_figures.py                        # Figures 1-6, A1
 │   └── run_all.py                           # runs the full pipeline in order
 ├── data/
@@ -135,6 +137,8 @@ output alone, without opening any file.
 | `05_vif_diagnostics.py` | Table 8 |
 | `06_sensitivity_confounding.py` | Table 9 (Oster 2019 coefficient-stability bounds) |
 | `07_precision_and_heterogeneity.py` | Table 10 (minimum detectable effect), Table 11 (stratum heterogeneity), Table 11b (exact covariance-aware stratum total effects, used by Figure 6) |
+| `09_buffalo_subsample.py` | Table A1 (buffalo-ownership sub-sample comparison) |
+| `10_village_clustered_robustness.py` | Table A2 (village-clustered standard errors for the net-liquidity and government-support coefficients) |
 | `08_figures.py` | Figures 1-6, A1 |
 
 ## A Note on Figure 5 and Figure 6: Exact vs. Approximate Standard Errors

@@ -117,6 +117,32 @@ covariances are negative. This correction was identified and applied
 before this package was finalized (see `CHANGELOG.md`); Figure 6 uses
 only the exact values.
 
+### `09_buffalo_subsample.py`
+Re-estimates the primary OLS and fractional logit models separately for
+buffalo-owning (N=98) and non-buffalo (N=188) farms, producing
+**Table A1**. This checks whether the primary net-liquidity association
+is driven disproportionately by one livestock-composition sub-group;
+the coefficient remains negative and similar in magnitude in both
+sub-samples, though neither reaches conventional significance at the
+reduced sample sizes.
+
+### `10_village_clustered_robustness.py`
+Produces **Table A2**. The survey sample is stratified and farms are
+nested within villages (`koy`): 193 villages for 286 farms, with up to
+15 farms sharing a village. The primary analyses (script 03) report
+White (HC1) heteroskedasticity-robust standard errors, which assume
+independence across observations. This script re-estimates the
+identical point estimates (beta) for the two variables most central to
+the manuscript's hypotheses and control-variable discussion -- net
+liquidity and government support -- using cluster-robust (CR1) standard
+errors clustered at the village level, and reports both side by side.
+The net-liquidity association is robust to village clustering in both
+specifications (fractional logit *p* moves from 0.046 to 0.044); the
+government-support control variable's OLS-only significance is not
+robust to clustering (*p* moves from 0.037 to 0.051), consistent with
+the cautious, non-causal interpretation already given to that variable
+in the manuscript (Section 4.4).
+
 ### `08_figures.py`
 Generates all six main-text figures plus Appendix Figure A1. Every
 numeric value plotted is read from the CSV outputs of scripts 01-07

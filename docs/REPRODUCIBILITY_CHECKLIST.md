@@ -52,7 +52,8 @@ reproducibility policies).
 ## Outputs
 
 - [x] Running `run_all.py` regenerates all 11 manuscript tables (plus
-      Tables 1b and 11b, and the USD-equivalents supplement) in `output/`.
+      Tables 1b and 11b, the USD-equivalents supplement, Appendix Table
+      A1, and Appendix Table A2) in `output/`.
 - [x] Running `run_all.py` regenerates all seven figures (six main-text
       figures plus Appendix Figure A1) in `figures/` at 300 DPI.
 - [x] A script-to-output correspondence table is provided
