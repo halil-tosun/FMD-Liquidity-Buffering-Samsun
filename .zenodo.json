@@ -1,0 +1,33 @@
+{
+  "title": "Financial Liquidity as an Independent Buffer Against Foot-and-Mouth Disease–Related Income Vulnerability in Mixed-Species Smallholder Farms",
+  "description": "<p>Complete reproducibility package for a study testing whether farm-household financial liquidity (cash relative to debt) is associated with reduced FMD-attributable income vulnerability independently of off-farm income diversification, using survey data from 286 mixed-species smallholder farms in Samsun Province, Turkiye, during the 2022-2023 production period, which coincided with a confirmed FMD incursion. Includes:</p><ul><li>Python source code reproducing dataset construction, descriptive statistics, OLS and fractional logit regression (main-effects and interaction models), outcome-decomposition and trimmed-sample robustness checks, VIF diagnostics, an Oster (2019) coefficient-stability bounding analysis for unobserved confounding, a minimum-detectable-effect precision analysis, a stratum-heterogeneity test, and all reported figures;</li><li>The complete farm-level analytical dataset (N=286 farms) and the original raw survey file;</li><li>Full documentation (codebook, data description with variable-level provenance and known data-quality notes, reproducibility checklist, and a step-by-step replication guide).</li></ul><p>The study finds that net financial liquidity is negatively associated with FMD-attributable income vulnerability under both OLS and fractional logit specifications, that this association is robust to outlier trimming and to a formal bound on unobserved confounding, and that no evidence of interaction with off-farm income diversification or heterogeneity across farm-size strata was detected.</p><p>This package is organized around the study itself rather than any single journal submission, so that it remains valid regardless of the eventual publication venue or manuscript title.</p>",
+  "creators": [
+    {
+      "name": "Tosun, Halil",
+      "affiliation": "ADA University, School of Agricultural and Food Sciences, Department of Animal Science, Baku, Azerbaijan",
+      "orcid": "https://orcid.org/0000-0001-5117-0390"
+    },
+    {
+      "name": "Turkten, Hatice",
+      "affiliation": "Ondokuz Mayis University, Faculty of Agriculture, Department of Agricultural Economics, Samsun, Turkiye",
+      "orcid": "https://orcid.org/0000-0003-2037-7756"
+    }
+  ],
+  "keywords": [
+    "foot-and-mouth disease",
+    "financial liquidity",
+    "household resilience",
+    "income vulnerability",
+    "smallholder farming",
+    "livestock economics",
+    "fractional logit",
+    "reproducibility",
+    "open science"
+  ],
+  "license": "MIT",
+  "upload_type": "Publication / Working paper",
+  "access_right": "open",
+  "language": "eng",
+  "notes": "The MIT License applies to the code in this repository. The farm-level survey dataset is original human-subjects research data and is governed separately; see docs/DATA_DESCRIPTION.md for provenance, anonymization, and reuse terms. Confirm ethics approval covers public deposition before publishing this record (see docs/REPRODUCIBILITY_CHECKLIST.md).",
+  "version": "1.0.0"
+}
